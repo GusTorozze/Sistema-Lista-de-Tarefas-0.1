@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sistema de Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Lista de Tarefas 1.0</h1>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nome</th>
+            <th>Custo</th>
+            <th>Data</th>
+            <th>Ações</th>
+        </tr>
+    </thead>
+    <tbody id="lista"></tbody>
+</table>
+
+<h3>Total: R$ <span id="total">0</span></h3>
+
+<hr>
+
+<h3>Incluir nova tarefa</h3>
+
+<input id="nome" placeholder="Nome">
+<input id="custo" type="number" placeholder="Custo">
+<input id="data" type="date">
+<button onclick="adicionar()"> Incluir Registro</button>
+
+</div>
+
+<!-- POPUP EDITAR -->
+<div id="modalEditar" class="modal">
+  <div class="modal-content">
+    <h3>Editar Tarefa</h3>
+
+    <input type="hidden" id="editId">
+
+    <label>Nome</label>
+    <input type="text" id="editNome">
+
+    <label>Custo</label>
+    <input type="number" id="editCusto">
+
+    <label>Data</label>
+    <input type="date" id="editData">
+
+    <div class="modal-buttons">
+      <button onclick="salvarEdicao()">Salvar</button>
+      <button onclick="fecharModal()">Cancelar</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
